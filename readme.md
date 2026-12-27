@@ -1,5 +1,53 @@
 <div align="center">
 
+# CSUFT-SafeCheckIn
+
+**平安打卡 · Windows 与 Android 双端客户端**
+
+[![Release](https://img.shields.io/badge/Release-v2.0.0-2463c8?style=flat-square)](https://github.com/XHuang234/csuft-pingan-daka/releases/tag/desktop-android-v2.0.0)
+[![Windows](https://img.shields.io/badge/Windows-x64-2463c8?style=flat-square)](https://github.com/XHuang234/csuft-pingan-daka/releases/download/desktop-android-v2.0.0/CSUFT-Safe-Checkin-Complete-Package.7z)
+[![Android](https://img.shields.io/badge/Android-1.8-16805c?style=flat-square)](https://github.com/XHuang234/csuft-pingan-daka/releases/download/desktop-android-v2.0.0/pingan-checkin-Android.apk)
+[![License](https://img.shields.io/badge/License-MIT-555?style=flat-square)](./LICENSE)
+
+**选择你的设备，点击卡片即可直接下载安装包。**
+
+<table>
+<tr>
+<td width="50%" align="center">
+<a href="https://github.com/XHuang234/csuft-pingan-daka/releases/download/desktop-android-v2.0.0/CSUFT-Safe-Checkin-Complete-Package.7z"><img src="./docs/safecheckin-download/windows.svg" alt="Windows 电脑版，下载 EXE 完整便携压缩包" width="100%"></a>
+<br><strong>Windows 电脑版</strong><br>
+<a href="https://github.com/XHuang234/csuft-pingan-daka/releases/download/desktop-android-v2.0.0/CSUFT-Safe-Checkin-Complete-Package.7z">下载完整 7z 压缩包</a><br>
+解压全部文件后运行启动器 EXE。<br>保留 app 和 tools 目录。
+</td>
+<td width="50%" align="center">
+<a href="https://github.com/XHuang234/csuft-pingan-daka/releases/download/desktop-android-v2.0.0/pingan-checkin-Android.apk"><img src="./docs/safecheckin-download/android.svg" alt="Android 手机版，直接下载 APK" width="100%"></a>
+<br><strong>Android 手机版</strong><br>
+<a href="https://github.com/XHuang234/csuft-pingan-daka/releases/download/desktop-android-v2.0.0/pingan-checkin-Android.apk">下载 APK 安装包</a><br>
+<a href="https://github.com/XHuang234/csuft-pingan-daka/releases/download/desktop-android-v2.0.0/pingan-checkin-Android.zip">备用 ZIP 压缩包</a><br>原有签名版本。
+</td>
+</tr>
+</table>
+
+[全部发布文件](https://github.com/XHuang234/csuft-pingan-daka/releases/tag/desktop-android-v2.0.0) · [SHA-256 校验](https://github.com/XHuang234/csuft-pingan-daka/releases/download/desktop-android-v2.0.0/SHA256SUMS.txt) · [双端源码](https://github.com/XHuang234/csuft-pingan-daka/tree/feat/desktop-android-clients/clients) · [上游 PR](https://github.com/HeWhenJay/csuft-pingan-daka/pull/7)
+
+## 双端界面预览
+
+<img src="./docs/safecheckin-download/preview.png" alt="Windows 与 Android 客户端界面，展示使用示例数据" width="100%">
+
+*预览使用示例数据，不包含真实账号信息。*
+
+</div>
+
+> Windows 程序未进行代码签名；请从本仓库下载并核对校验值。项目仅供个人学习研究，请遵守学校规定。
+
+---
+
+## 上游 Web 控制台说明
+
+以下保留原仓库的文档与原作者信息。双端客户端下载请使用上方链接。
+
+<div align="center">
+
 # 中南林业科技大学 · 平安打卡控制台 (v2.0.0)
 
 **本地运行 · 无需 Python · 仅解密目标域名 · 支持系统原生定时任务的 CSUFT 平安打卡 / 平安签到 / 晚打卡工具**
